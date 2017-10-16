@@ -14,7 +14,7 @@ Um tutorial legal para quem não conhece o git é:[Tudo que você queria saber s
 
 Exemplo de código:
 
-`
+```c
 #include <stdio.h>
 
 int main(void)
@@ -24,6 +24,6 @@ int main(void)
 	printf("Esta eh outra linha!\n");
 	return 0;
 }
-`
+```
 
 
