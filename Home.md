@@ -2,11 +2,11 @@
 
 ## Introdução
 
-Este é um tutorial dobre o módulo wifi ESP8266. Vamos desenvolver vário sprojetos de exemplo para você aprender!
+Este é um tutorial dobre o módulo wifi ESP8266. Vamos desenvolver vários projetos de exemplo para você aprender!
 
 Os códigos estão disponiveis aqui no github, é só clonar!
 
-Um tutoril legal para quem não conhece o git é:[Tudo que você queria saber sobre Git e GitHub, mas tinha vergonha de perguntar](https://tableless.com.br/tudo-que-voce-queria-saber-sobre-git-e-github-mas-tinha-vergonha-de-perguntar/)
+Um tutorial legal para quem não conhece o git é:[Tudo que você queria saber sobre Git e GitHub, mas tinha vergonha de perguntar](https://tableless.com.br/tudo-que-voce-queria-saber-sobre-git-e-github-mas-tinha-vergonha-de-perguntar/)
 
 Comece aqui!
 
