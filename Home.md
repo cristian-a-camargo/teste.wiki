@@ -14,7 +14,8 @@ Um tutorial legal para quem não conhece o git é:[Tudo que você queria saber s
 
 Exemplo de código:
 
-`#include <stdio.h>
+`
+#include <stdio.h>
 
 int main(void)
 {
