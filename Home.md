@@ -12,6 +12,17 @@ Os códigos estão disponiveis aqui no github, é só clonar!
 
 Um tutorial legal para quem não conhece o git é:[Tudo que você queria saber sobre Git e GitHub, mas tinha vergonha de perguntar](https://tableless.com.br/tudo-que-voce-queria-saber-sobre-git-e-github-mas-tinha-vergonha-de-perguntar/)
 
-Comece aqui!
+Exemplo de código:
+
+`#include <stdio.h>
+
+int main(void)
+{
+	printf("Ola mundo da programacao! Sou o Cristian!\n");
+	
+	printf("Esta eh outra linha!\n");
+	return 0;
+}
+`
 
 
